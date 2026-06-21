@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="100" fill="#161b22"/>
+  <circle cx="256" cy="256" r="200" fill="none" stroke="#21262d" stroke-width="32"/>
+  <!-- track ring progress arc ~60% -->
+  <circle cx="256" cy="256" r="200" fill="none" stroke="#2f81f7" stroke-width="32" stroke-linecap="round"
+    stroke-dasharray="1256.6" stroke-dashoffset="502.6" transform="rotate(-90 256 256)"/>
+  <!-- runner figure -->
+  <g transform="translate(256,220)" fill="none" stroke="#e6edf3" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
+    <!-- head -->
+    <circle cx="0" cy="-65" r="22" fill="#e6edf3"/>
+    <!-- torso -->
+    <line x1="0" y1="-43" x2="0" y2="20"/>
+    <!-- left arm (forward) -->
+    <line x1="0" y1="-30" x2="30" y2="-55"/>
+    <line x1="30" y1="-55" x2="15" y2="-75"/>
+    <!-- right arm (back) -->
+    <line x1="0" y1="-30" x2="-25" y2="-10"/>
+    <!-- left leg (back) -->
+    <line x1="0" y1="20" x2="-30" y2="60"/>
+    <line x1="-30" y1="60" x2="-15" y2="80"/>
+    <!-- right leg (forward) -->
+    <line x1="0" y1="20" x2="28" y2="45"/>
+    <line x1="28" y1="45" x2="50" y2="55"/>
+  </g>
+  <!-- distance text -->
+  <text x="256" y="420" text-anchor="middle" fill="#8b949e" font-family="Arial,sans-serif" font-size="42" font-weight="600">track</text>
+</svg>

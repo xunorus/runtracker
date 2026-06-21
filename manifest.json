@@ -1,0 +1,18 @@
+{
+  "name": "Mi Carrera - Tracker GPS",
+  "short_name": "Mi Carrera",
+  "description": "GPS running tracker con metas de distancia, ritmo y progreso visual",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#0d1117",
+  "background_color": "#0d1117",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
